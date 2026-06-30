@@ -1,0 +1,565 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing:border-box;
+  font-family: 'Roboto', sans-serif;
+}
+body{
+  -webkit-font-smoothing: antialiased;
+    letter-spacing: .1px;
+    font-weight: 400;
+    line-height: 1.7em;
+    color: #414141;
+    overflow-x:hidden;
+    
+}
+.bg-black{
+  background-color: #000000;
+}
+/*----------------banner section style starts -------------*/
+.branding-logo{
+  position: absolute;
+  width: 520px;
+  margin: auto;
+  height: 193px; 
+  left:10%;
+  top:25.5%;
+  /*left: 0;
+  right: 0;
+ 
+  bottom: 0;
+  top: 0;*/
+img{
+  border-radius:5px;
+}
+}
+@media screen and (max-width:991px){
+  .branding-logo{
+    top:20%;
+    width: 420px;
+    height: 193px; 
+  }
+
+}
+@media screen and (max-width:768px){
+  .branding-logo{
+    top:25%;
+    width: 200px;
+    height: 190px; 
+  }
+
+}
+@media screen and (max-width:576px){
+  .branding-logo{
+    left:5%;
+    top:20%;
+    width: 100px;
+    height: 100px; 
+  }
+
+}
+
+.banner-img{
+  img{
+    display:none;
+ 
+}
+position:relative;
+background-image: url(../img/banner.PNG);
+background-repeat: no-repeat;
+background-size: cover;
+height:700px;
+
+  @media screen and (max-width:1444px){
+    img{
+      display:block;
+  } 
+  background-image: none;
+  height:auto;
+    
+  }
+ 
+
+}
+/*----------------banner section style ends -------------*/
+/*----------------URBANSCAPE DYNASTY section style starts -------------*/
+.urbanscape-contents{
+  
+  h1{
+    color: #222;
+    font-size:45px;
+  }
+  p{
+     color: #414141;
+  }
+  a{ 
+    color: #2196f3;
+    text-decoration: none;
+    &:hover{
+      font-weight:bolder;
+    }
+  }
+  @media screen and (max-width:768px){
+    h1{
+     
+      font-size:35px;
+      
+    } 
+    
+  }
+  @media screen and (max-width:576px){
+    h1{
+     
+      font-size:25px;
+      
+    } 
+    
+  }
+}
+
+/*----------------URBANSCAPE DYNASTY section style ends -------------*/
+ /*----------------location section starts -------------*/ 
+ .location-details{
+   
+   h2{
+    color: #222;
+    font-size:45px;
+  }
+  p{
+    color: #000 !important;
+  }
+  ul{
+    li{
+      font-size:16px;
+      line-height: 1.6em;
+    }
+  }
+  @media screen and (max-width:768){
+    h2{
+     
+      font-size:35px;
+      
+    } 
+    
+  }
+  @media screen and (max-width:576px){
+    h2{
+     
+      font-size:25px;
+      
+    } 
+    
+  }
+}
+
+
+/*----------------location section ends -------------*/ 
+/*----------------floor plan style starts-----------*/
+.floor-plans{
+  h2{
+    color: #222;
+    font-size:45px;
+    
+  } 
+  a{ 
+    color: #2196f3;
+    &:hover{
+      font-weight:bolder;
+    }
+  }
+  @media screen and (max-width:768px){
+    h2{
+     
+      font-size:35px;
+      
+    } 
+    
+  }
+  @media screen and (max-width:576px){
+    h12{  
+      font-size:25px;  
+    }   
+  }
+}
+/*----------------floor plan style ends-----------*/
+/*----------------project updates style ends-----------*/
+.project-updates{
+  h2{
+    color: #222;
+    font-size:45px;
+    font-weight:400;
+  } 
+  @media screen and (max-width:768px){
+    h2{
+      color: #222;
+      font-size:35px;
+      font-weight:400;
+    } 
+    
+  }
+  @media screen and (max-width:576px){
+    h2{
+     
+      font-size:25px;
+      
+    } 
+    
+  }
+}
+/*----------------project-updates  style ends-----------*/
+/*----------lexury and bands  style starts-------------*/
+  .lexury-brands{
+    background: #f3cf05;
+    color: #000;
+    .text-black{
+        color:#000000 ;
+        font-size:34px;
+        font-weight:400;
+    }
+    @media screen and (max-width:768px){
+      .text-black{
+       
+        font-size:34px;
+      
+    }
+      
+    }
+    @media screen and (max-width:576px){
+      .text-black{
+        font-size:24px;  
+    }
+      
+    }
+  }
+/*----------lexury and bands  style ends-------*/
+/*----------amenities  style starts-------------*/
+.Amenities{
+  background: #01aef0;
+  color: #FFF;
+  h2{
+      color:#000000 ;
+      font-size:45px;
+      font-weight:400;
+  }
+  @media screen and (max-width:768px){
+    h2{
+     
+      font-size:30px;
+      font-weight:400;
+  }
+    
+  }
+  @media screen and (max-width:573px){
+    h2{
+     
+      font-size:25px;
+      font-weight:400;
+  }
+    
+  }
+}
+/*----------amenities  style ends-------*/
+/*--------footer style starts---------------*/
+  .footer-contents{
+    background: #222222;
+    color: #eee;
+      h3{
+        border-bottom:1px dashed #4c4c4c;
+        font-size:16px;
+        font-weight: 500;
+       
+      
+      }
+      p{
+        font-size: 13px;
+      }
+      a{
+        text-decoration:none;
+        color:white;
+      }
+      .footer-bottom{
+        background: #666;
+      }
+      @media screen and (max-width:678px){
+        h3{
+          font-size:16px;
+        }
+        .footer-bottom{
+          font-size:12px;
+        }
+        
+      }
+  }
+
+/*--------footer style ends---------------*/
+.form-footer {
+  border: 0px;
+  border-bottom: 1px solid #606666;
+  border-radius: 0px;
+  background-color: transparent!important;
+  margin-bottom: 12px;
+  height: 35px; 
+  padding: 6px 6px 6px 0px;
+}
+.Amenities{
+  .form-con{
+transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+  }
+  background: #01aef0;
+  color: #FFF;
+  h2{
+      color:#000000 ;
+      font-size:45px;
+      font-weight:400;
+  }
+  .form-details{
+    padding: 30px 40px 10px; 
+    border-radius: 5px;
+    box-shadow: -2px -2px 6px 0 rgba(0,0,0,.1);
+   
+  }
+  form{
+  
+        .error1{
+             color:#ff0000;
+          }
+       input.error1{
+          border-bottom:1px solid #ff0000 !important;
+        }
+  
+  input#fot_name
+  #replyMsg{
+  text-align:center;
+  padding:5px;    
+  }
+    input:focus{
+     
+        box-shadow:none!important;
+        border-bottom:2px solid  #66afe9;
+        outline: 0;
+          
+        
+      
+    }
+    input{
+      border:none;
+      border-radius: 0px;
+      border-bottom:2px solid #C1BBC1;
+      box-shadow: none;
+      background-color: transparent;
+  
+
+        .form-control{
+          outline:none !important;
+              text-decoration: none;
+              font-size: 13px;
+              color: #666666;
+              background-color: transparent;
+              
+             -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+              box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+              -webkit-transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+              -o-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+              transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+        }
+  
+    }
+    .btn-blue {
+      background-color: #01aef0 !important;
+      color: #FFF !important;
+      font-size:15px;
+      border-radius:5px;
+  }
+   
+  }
+  @media screen and (max-width:768px){
+    h2{
+     
+      font-size:26px;
+  }
+  .btn-center{
+    text-align: center!important;
+  }
+
+    
+  }
+}
+@media screen and (max-width:768px){
+.btn-center{
+  text-align: center!important;
+}  
+}
+#disc-bg {
+  background: rgba(0, 0, 0, 0.8) none repeat scroll 0 0;
+  display: block;
+  height: 100%;
+  left: 0;
+  position: fixed;
+  text-align: center;
+  top: 0;
+  width: 100%;
+  z-index: 999999;
+}
+#disc-bg .content {
+  background: #fff none repeat scroll 0 0;
+  box-shadow: 0px 0px 6px 7px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  color: #434343;
+  font-family: Arial;
+  font-size: 13px;
+  height: auto;
+  left: 0;
+  margin: 0 auto;
+  padding: 2%;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  top: 49%;
+  transform: translateY(-50%);
+  width: 43%;
+}
+
+#disc-bg .content p {
+ text-align: left; 
+ line-height:18px;
+  font-size:12px;
+}
+.agree-popup {
+  //background: #3397d1 none repeat scroll 0 0;
+  border-radius: 5px;
+  color: #01aef0;
+  cursor: pointer;
+  padding: 0px 22px;
+  text-decoration: none;
+   display:inline-block; 
+  //margin-top:10px;
+  font-weight: bolder;
+  font-size: 25px;
+}
+#disc-bg .content h2 {
+  color: #01aef0;
+  display: block;
+  font-size: 29px;
+  font-weight: bold;
+  //margin-bottom: 10px;
+}
+@media only screen and (max-width: 1280px) {
+#disc-bg .content p {
+  line-height: 15px;
+  text-align: justify;
+}
+}
+@media only screen and (max-width: 1024px) {
+#disc-bg .content p {
+  line-height: 13px;
+  text-align: justify;
+  font-size: 11px;
+}	
+}
+@media screen and (max-width: 800px) {
+#disc-bg .content {width: 90%;}
+.content-view{ max-height:270px; overflow: auto}
+#disc-bg .content p {padding-right:10px;}
+#disc-bg .content h2 {font-size: 22px;}
+}
+.box-pop{
+  //box-shadow: 0px 0px 5px 3px rgba(0,0,0,0.75);
+  //box-shadow: -2px -2px 6px 0 rgba(0,0,0,.1);
+  
+}
+
+  .enquiry-box{
+    .form-con{
+      transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+        }
+        background: #01aef0;
+        color: #FFF;
+        h2{
+            color:#000000 ;
+            font-size:45px;
+            font-weight:400;
+        }
+        .form-details{
+          padding: 30px 40px 10px; 
+          border-radius: 5px;
+         // box-shadow: -2px -2px 6px 0 rgba(0,0,0,.1);
+        
+         
+        }
+        form{
+        
+              .error1{
+                   color:#ff0000;
+                   text-align: left;
+                }
+             input.error1{
+                border-bottom:1px solid #ff0000 !important;
+              }
+        
+              input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  border-bottom: 1px solid rgb(119, 134, 119);
+  -webkit-text-fill-color: #666666;
+  //-webkit-box-shadow: 0 0 0px 1000px #000 inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+        input#fot_name
+        #replyMsg{
+        text-align:center;
+        padding:5px;    
+        }
+          input:focus{
+           
+              box-shadow:none!important;
+              border-bottom:2px solid  #66afe9;
+              outline: 0;
+                
+              
+            
+          }
+          input{
+            border:none;
+            border-radius: 0px;
+            border-bottom:2px solid #C1BBC1;
+            box-shadow: none;
+            background-color: transparent;
+      
+              .form-control{
+                outline:none !important;
+                    text-decoration: none;
+                    font-size: 13px;
+                    color: #666666;
+                    background-color: transparent;
+                    
+                   -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+                    box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+                    -webkit-transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+                    -o-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+                    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+              }
+        
+          }
+          .btn-blue {
+            background-color: #01aef0 !important;
+            color: #FFF !important;
+            font-size:15px;
+            border-radius:5px;
+        }
+         
+        }
+        @media screen and (max-width:678px){
+          h2{
+           
+            font-size:30px;
+            font-weight:400;
+        }
+          
+        }
+  }
